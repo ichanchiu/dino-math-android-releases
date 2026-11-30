@@ -204,7 +204,7 @@
       "downloadUrl": "https://github.com/ichanchiu/dino-math-android-releases/releases/download/android-word-hunt-2026-11-30/dino-word-hunt-tw.apk",
       "courseContentBundled": true,
       "additionalDownloadsRequired": false,
-      "website": null
+      "website": "https://dino-word-hunt-tw.dinoailearning.com/"
     },
     {
       "name": "迪諾文字大尋寶（繁中＋日文）",
@@ -225,7 +225,7 @@
       "downloadUrl": "https://github.com/ichanchiu/dino-math-android-releases/releases/download/android-word-hunt-2026-11-30/dino-word-hunt-twja.apk",
       "courseContentBundled": true,
       "additionalDownloadsRequired": false,
-      "website": null
+      "website": "https://dino-word-hunt-twja.dinoailearning.com/"
     },
     {
       "name": "迪诺文字大寻宝（簡中＋英文）",
@@ -246,7 +246,7 @@
       "downloadUrl": "https://github.com/ichanchiu/dino-math-android-releases/releases/download/android-word-hunt-2026-11-30/dino-word-hunt-cn.apk",
       "courseContentBundled": true,
       "additionalDownloadsRequired": false,
-      "website": null
+      "website": "https://dino-word-hunt-cn.dinoailearning.com/"
     },
     {
       "name": "迪诺文字大寻宝（簡中＋日文）",
@@ -267,7 +267,7 @@
       "downloadUrl": "https://github.com/ichanchiu/dino-math-android-releases/releases/download/android-word-hunt-2026-11-30/dino-word-hunt-cnja.apk",
       "courseContentBundled": true,
       "additionalDownloadsRequired": false,
-      "website": null
+      "website": "https://dino-word-hunt-cnja.dinoailearning.com/"
     }
   ],
   "canInstallTogether": true,

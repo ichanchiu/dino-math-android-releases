@@ -2,6 +2,7 @@
 
 ## 2026 年 11 月 30 日 · 迪諾文字大尋寶 1.0.0
 
+- 四款會員網頁版已上線。登入同一會員帳號，即可在另一台裝置開啟同一門網頁課程，接續已儲存的字卡與測驗進度。
 - 提供繁中英、繁中日、簡中英、簡中日四款獨立教材。安裝後首次連網登入，保留登入可離線使用 180 天。
 - 字卡、遊戲與測驗會記錄實際進度。平板可從「返回選單」回到九冊課程，或按「關閉程式」離開。登出收在會員選單，須再確認一次。
 - 四款都包含中文與第二語言的教材錄音。口說關卡可在裝置上辨識中文，開麥克風時會向 Android 取得授權。
@@ -43,3 +44,7 @@
 | 數學遊樂園 | [https://mathpark.dinoailearning.com/](https://mathpark.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/mathpark.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/mathpark.apk) |
 | 四則運算表（繁中＋英文） | [https://arithmetic-tables.dinoailearning.com/](https://arithmetic-tables.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables.apk) |
 | 四則運算表（簡中＋英文） | [https://arithmetic-tables-cn.dinoailearning.com/](https://arithmetic-tables-cn.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables-cn.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables-cn.apk) |
+| 迪諾文字大尋寶（繁中＋英文） | [https://dino-word-hunt-tw.dinoailearning.com/](https://dino-word-hunt-tw.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-tw.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-tw.apk) |
+| 迪諾文字大尋寶（繁中＋日文） | [https://dino-word-hunt-twja.dinoailearning.com/](https://dino-word-hunt-twja.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-twja.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-twja.apk) |
+| 迪诺文字大寻宝（簡中＋英文） | [https://dino-word-hunt-cn.dinoailearning.com/](https://dino-word-hunt-cn.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cn.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cn.apk) |
+| 迪诺文字大寻宝（簡中＋日文） | [https://dino-word-hunt-cnja.dinoailearning.com/](https://dino-word-hunt-cnja.dinoailearning.com/) | [https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cnja.apk](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cnja.apk) |
