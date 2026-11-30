@@ -9,6 +9,10 @@ basic-geometry-cn.apk　基础几何（簡中＋英文）
 arithmetic-tables.apk　四則運算表（繁中＋英文）
 arithmetic-tables-cn.apk　四则运算表（簡中＋英文）
 science.apk　自然科學小學堂（繁中＋英文）
+dino-word-hunt-tw.apk　迪諾文字大尋寶（繁中＋英文）
+dino-word-hunt-twja.apk　迪諾文字大尋寶（繁中＋日文）
+dino-word-hunt-cn.apk　迪诺文字大寻宝（簡中＋英文）
+dino-word-hunt-cnja.apk　迪诺文字大寻宝（簡中＋日文）
 ## 登入與學習紀錄
 
 - 已安裝舊版的使用者可直接覆蓋安裝。若裝置已有 30 天授權，請用相同會員帳號連網重新登入一次，即可換成 180 天授權。原本的本機學習紀錄可繼續使用。
