@@ -268,6 +268,31 @@
       "courseContentBundled": true,
       "additionalDownloadsRequired": false,
       "website": "https://dino-word-hunt-cnja.dinoailearning.com/"
+    },
+    {
+      "name": "See It and Say It S1～S6（繁體學生版）",
+      "slug": "s-series",
+      "filename": "s-series.apk",
+      "package": "com.dinoailearning.sseries.offline",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "bytes": 2143595149,
+      "sha256": "3b30a657d9f8f4ad7367ef62be6f4711c743c0ba8b8a102c7e5ca268fc8e5b56",
+      "certificateSha256": "4d653a60e8b22bc15cc3bcdefa80683b1cb050415e67fdaca9da8da691dfa59c",
+      "minimumApi": 26,
+      "targetApi": 36,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "downloadUrl": "https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-series-1.0.0/s-series.apk",
+      "courseContentBundled": true,
+      "additionalDownloadsRequired": false,
+      "website": "https://s-series.dinoailearning.com/",
+      "portal": "https://web-park.dinoailearning.com/",
+      "authorizationDays": 180,
+      "progressStorage": "on device per signed-in member, synchronized when online",
+      "recordedAudioStorage": "on device only"
     }
   ],
   "canInstallTogether": true,
@@ -276,5 +301,6 @@
   "everyCourseBundleIncluded": true,
   "additionalDownloadsRequired": false,
   "existingWebsitesManagedSeparately": true,
-  "progressStorage": "on device, per signed-in member"
+  "progressStorage": "on device, per signed-in member",
+  "indexUpdated": "2026-12-07"
 }
