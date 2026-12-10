@@ -16,5 +16,13 @@
 | 迪诺文字大寻宝（簡中＋英文） | [網頁版](https://dino-word-hunt-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cn.apk) |
 | 迪诺文字大寻宝（簡中＋日文） | [網頁版](https://dino-word-hunt-cnja.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cnja.apk) |
 | See It and Say It S1～S6（繁體學生版，12 本） | [網頁版](https://s-series.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-series-1.0.0/s-series.apk) |
+| See It and Say It S1 学生版 | [網頁版](https://s1-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s1-cn.apk) |
+| See It and Say It S2 学生版 | [網頁版](https://s2-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s2-cn.apk) |
+| See It and Say It S3 学生版 | [網頁版](https://s3-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s3-cn.apk) |
+| See It and Say It S4 学生版 | [網頁版](https://s4-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s4-cn.apk) |
+| See It and Say It S5 学生版 | [網頁版](https://s5-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s5-cn.apk) |
+| See It and Say It S6 学生版 | [網頁版](https://s6-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s6-cn.apk) |
+| DINO 挑戰邏輯島 | [網頁版](https://logic-island.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/logic-island.apk) |
+| DINO 挑战逻辑岛 | [網頁版](https://logic-island-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/logic-island-cn.apk) |
 
 [DINO AI 遊學樂園・會員課程入口](https://web-park.dinoailearning.com/)
