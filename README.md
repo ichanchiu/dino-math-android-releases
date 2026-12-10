@@ -22,8 +22,8 @@
 | See It and Say It S4 学生版 | [網頁版](https://s4-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s4-cn.apk) |
 | See It and Say It S5 学生版 | [網頁版](https://s5-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s5-cn.apk) |
 | See It and Say It S6 学生版 | [網頁版](https://s6-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/s6-cn.apk) |
-| DINO 挑戰邏輯島 | [網頁版](https://logic-island.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/logic-island.apk) |
-| DINO 挑战逻辑岛 | [網頁版](https://logic-island-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/logic-island-cn.apk) |
+| DINO 挑戰邏輯島 | [網頁版](https://logic-island.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/logic-island-1.0.1/logic-island.apk) |
+| DINO 挑战逻辑岛 | [網頁版](https://logic-island-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/logic-island-1.0.1/logic-island-cn.apk) |
 
 [DINO AI 遊學樂園・會員課程入口](https://web-park.dinoailearning.com/)
 
