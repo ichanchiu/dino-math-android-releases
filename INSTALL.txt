@@ -14,8 +14,18 @@ dino-word-hunt-twja.apk　迪諾文字大尋寶（繁中＋日文）
 dino-word-hunt-cn.apk　迪诺文字大寻宝（簡中＋英文）
 dino-word-hunt-cnja.apk　迪诺文字大寻宝（簡中＋日文）
 s-series.apk　See It and Say It S1～S6（繁體學生版，共 12 本）
+s1-cn.apk　See It and Say It S1（簡體學生版）
+s2-cn.apk　See It and Say It S2（簡體學生版）
+s3-cn.apk　See It and Say It S3（簡體學生版）
+s4-cn.apk　See It and Say It S4（簡體學生版）
+s5-cn.apk　See It and Say It S5（簡體學生版）
+s6-cn.apk　See It and Say It S6（簡體學生版）
+logic-island.apk　DINO 挑戰邏輯島（繁體）
+logic-island-cn.apk　DINO 挑战逻辑岛（簡體）
 
 ## 登入與學習紀錄
+
+S1～S6 簡體學生版請向教務領取本冊的登入單，同一冊的網站和 APK 共用帳密。DINO 挑戰邏輯島繁體、簡體皆使用公司會員帳密。
 
 - 已安裝舊版的使用者可直接覆蓋安裝。若裝置已有 30 天授權，請用相同會員帳號連網重新登入一次，即可換成 180 天授權。原本的本機學習紀錄可繼續使用。
 - 首次安裝後連網登入，接著可以在飛航模式開課、朗讀、作答和玩遊戲。

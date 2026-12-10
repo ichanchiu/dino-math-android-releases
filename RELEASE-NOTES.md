@@ -1,5 +1,13 @@
 # DINO AI 課程 App 近期更新
 
+## 2026-12-10　簡體學生 S1～S6 與 DINO 挑戰邏輯島
+
+- 簡體學生 S1～S6 各有網站和 Android App。每冊含 Book A、Book B，學生在同冊的兩端使用同一組課程帳密。
+- DINO 挑戰邏輯島繁體與簡體各有網站、APK。請用公司會員帳密登入。
+- 八個 APK 都已包含教材，首次連網登入時保留「保持登入」，可離線使用 180 天，回到線上會同步學習進度。
+
+[八款網站與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/courses-2026-12-10)
+
 ## 2026-12-07　See It and Say It S1～S6
 
 - 繁體學生版新增 12 本教材。每級可選 A、B，六級共用一個網站和一個 Android 安裝檔。

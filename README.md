@@ -26,3 +26,5 @@
 | DINO 挑战逻辑岛 | [網頁版](https://logic-island-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-10/logic-island-cn.apk) |
 
 [DINO AI 遊學樂園・會員課程入口](https://web-park.dinoailearning.com/)
+
+S1～S6 簡體學生版請向教務領取本冊的登入單，同一冊的網站和 APK 共用帳密。DINO 挑戰邏輯島繁體、簡體皆使用公司會員帳密。
