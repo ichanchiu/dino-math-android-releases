@@ -1,5 +1,9 @@
 # DINO AI 課程 App 近期更新
 
+## 2026-12-12　S 系列跨課程帳號
+
+六款簡體學生版與六冊合併老師版支援教務開通的跨課程帳號。帳號首次登入開始計時，手機、平板與網頁共用效期，各課程分別保存學習紀錄。Android 1.0.1 支援到期前剩餘天數的離線授權。[七款網站與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/s-cn-course-accounts-1.0.1)
+
 ## 2026-12-12　See It and Say It 簡體老師版
 
 - 六冊合併在同一個網站與 APK，含教師教材、課堂教學與正式教案。
