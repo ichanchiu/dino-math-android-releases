@@ -1,5 +1,11 @@
 # DINO AI 課程 App 近期更新
 
+## 2026-12-12　See It and Say It 簡體老師版
+
+- 六冊合併在同一個網站與 APK，含教師教材、課堂教學與正式教案。
+- 教務授權一次即可使用全部六冊，首次連網登入後，Android 可離線使用 180 天。
+- [網頁版](https://s-series-teacher-cn.dinoailearning.com/)　[下載頁](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/s-series-teacher-cn-1.0.0)　[下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-series-teacher-cn-1.0.0/s-series-teacher-cn.apk)
+
 ## 2026-12-10　簡體學生 S1～S6 與 DINO 挑戰邏輯島
 
 - 邏輯島 1.0.1 可直接覆蓋安裝。遊戲進度依會員同步，替角色取名的錄音保留在錄製裝置。 [繁簡兩款下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/logic-island-1.0.1)
