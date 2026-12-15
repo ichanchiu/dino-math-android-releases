@@ -1,5 +1,9 @@
 # DINO AI 課程 App 近期更新
 
+## 2026-12-15　S 系列簡體版作業與分享
+
+Android 1.0.2 支援直接覆蓋安裝，修正微信作業連結與成績碼，新增貼上作業、儲存和分享配音功能。[收發作業指南](https://s-apps.dinoailearning.com/homework/) · [七款網站與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/s-cn-homework-1.0.2)
+
 ## 2026-12-12　S 系列跨課程帳號
 
 六款簡體學生版與六冊合併老師版支援教務開通的跨課程帳號。帳號首次登入開始計時，手機、平板與網頁共用效期，各課程分別保存學習紀錄。Android 1.0.1 支援到期前剩餘天數的離線授權。[七款網站與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/s-cn-course-accounts-1.0.1)
