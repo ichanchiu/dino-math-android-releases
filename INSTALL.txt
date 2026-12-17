@@ -22,6 +22,15 @@ s5-cn.apk　See It and Say It S5（簡體學生版）
 s6-cn.apk　See It and Say It S6（簡體學生版）
 logic-island.apk　DINO 挑戰邏輯島（繁體）
 logic-island-cn.apk　DINO 挑战逻辑岛（簡體）
+s7-cn.apk　See It and Say It S7（簡體學生版）
+s8-cn.apk　See It and Say It S8（簡體學生版）
+s9-cn.apk　See It and Say It S9（簡體學生版）
+s10-cn.apk　See It and Say It S10（簡體學生版）
+s11-cn.apk　See It and Say It S11（簡體學生版）
+s12-cn.apk　See It and Say It S12（簡體學生版）
+s-series-teacher-cn2.apk　See It and Say It S7～S12（簡體老師版，六冊合併）
+math-adventure.apk　DINO 數學大冒險（繁中＋英文）
+math-adventure-cn.apk　DINO 数学大冒险（簡中＋英文）
 
 ## 登入與學習紀錄
 
@@ -43,3 +52,11 @@ S 系列的學習進度會在可連網時依會員同步，學生自己錄製的
 s-series-teacher-cn.apk　See It and Say It S1～S6 簡體老師版（六冊合併）
 
 S 系列簡體學生版與老師版 1.0.2 可直接覆蓋安裝。每次連網登入後最長可離線 180 天，使用期限較短時以帳號到期日為準。
+
+S7～S12 簡體學生版分冊安裝，原 S1、S2、S3、S4、S5、S6 帳號依序對應 S7、S8、S9、S10、S11、S12。已開通 S1～S6 簡體老師版的帳號可登入 S7～S12 老師版，一次使用六冊。
+
+DINO 數學大冒險繁中英版使用公司會員登入，簡中英版請使用教務在帳號中心開通的課程帳號。
+
+S 系列下載頁　https://s-apps.dinoailearning.com/
+數學大冒險下載頁　https://s-apps.dinoailearning.com/math-adventure/
+核對 SHA-256 時，官網檔名多了 -1.0.0，與對應的 GitHub 備援檔內容相同。

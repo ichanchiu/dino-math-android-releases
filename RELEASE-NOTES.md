@@ -1,5 +1,13 @@
 # DINO AI 課程 App 近期更新
 
+## 2026-12-17　See It and Say It S7～S12 簡體版與 DINO 數學大冒險 1.0.0
+
+S7～S12 簡體學生版分冊安裝，原 S1、S2、S3、S4、S5、S6 帳號依序對應 S7、S8、S9、S10、S11、S12。已開通 S1～S6 簡體老師版的帳號可登入 S7～S12 老師版，一次使用六冊。
+
+DINO 數學大冒險繁中英版使用公司會員登入，簡中英版請使用教務在帳號中心開通的課程帳號。
+
+[S 系列下載頁](https://s-apps.dinoailearning.com/) · [數學大冒險下載頁](https://s-apps.dinoailearning.com/math-adventure/) · [網頁版與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/courses-2026-12-17)
+
 ## 2026-12-15　S 系列簡體版作業與分享
 
 Android 1.0.2 支援直接覆蓋安裝，修正微信作業連結與成績碼，新增貼上作業、儲存和分享配音功能。[收發作業指南](https://s-apps.dinoailearning.com/homework/) · [七款網站與 APK 下載](https://github.com/ichanchiu/dino-math-android-releases/releases/tag/s-cn-homework-1.0.2)

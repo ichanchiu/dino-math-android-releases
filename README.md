@@ -25,6 +25,21 @@
 | See It and Say It S6 学生版 | [網頁版](https://s6-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-cn-homework-1.0.2/s6-cn.apk) |
 | DINO 挑戰邏輯島 | [網頁版](https://logic-island.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/logic-island-1.0.1/logic-island.apk) |
 | DINO 挑战逻辑岛 | [網頁版](https://logic-island-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/logic-island-1.0.1/logic-island-cn.apk) |
+| See It and Say It S7（簡體學生版） | [網頁版](https://s7-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s7-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s7-cn.apk) |
+| See It and Say It S8（簡體學生版） | [網頁版](https://s8-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s8-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s8-cn.apk) |
+| See It and Say It S9（簡體學生版） | [網頁版](https://s9-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s9-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s9-cn.apk) |
+| See It and Say It S10（簡體學生版） | [網頁版](https://s10-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s10-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s10-cn.apk) |
+| See It and Say It S11（簡體學生版） | [網頁版](https://s11-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s11-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s11-cn.apk) |
+| See It and Say It S12（簡體學生版） | [網頁版](https://s12-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s12-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s12-cn.apk) |
+| See It and Say It S7～S12（簡體老師版，六冊合併） | [網頁版](https://s-series-teacher-cn2.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/s-series-teacher-cn2-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/s-series-teacher-cn2.apk) |
+| DINO 數學大冒險（繁中＋英文） | [網頁版](https://math-adventure.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/math-adventure-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/math-adventure.apk) |
+| DINO 数学大冒险（簡中＋英文） | [網頁版](https://math-adventure-cn.dinoailearning.com/) | [下載 APK](https://s-apps.dinoailearning.com/android/math-adventure-cn-1.0.0.apk) · [GitHub 備援](https://github.com/ichanchiu/dino-math-android-releases/releases/download/courses-2026-12-17/math-adventure-cn.apk) |
+
+[S 系列下載頁](https://s-apps.dinoailearning.com/) · [數學大冒險下載頁](https://s-apps.dinoailearning.com/math-adventure/)
+
+S7～S12 簡體學生版分冊安裝，原 S1、S2、S3、S4、S5、S6 帳號依序對應 S7、S8、S9、S10、S11、S12。已開通 S1～S6 簡體老師版的帳號可登入 S7～S12 老師版，一次使用六冊。
+
+DINO 數學大冒險繁中英版使用公司會員登入，簡中英版請使用教務在帳號中心開通的課程帳號。
 
 [DINO AI 遊學樂園・會員課程入口](https://web-park.dinoailearning.com/)
 
