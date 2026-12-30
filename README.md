@@ -1,20 +1,22 @@
 # DINO AI 課程下載
 
+[所有課程與各平台下載（網頁、Android、Windows、iPhone／iPad）](https://apps.dinoailearning.com/)
+
 | 課程 | 網頁版 | Android 下載 |
 |---|---|---|
-| 數學遊樂園 | [網頁版](https://mathpark.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/mathpark.apk) |
-| 新課綱數學 | [網頁版](https://newmath.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/newmath.apk) |
-| 迪諾玩注音（繁中＋英文） | [網頁版](https://zhuyin.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/zhuyin.apk) |
-| 迪诺玩拼音（簡中＋英文） | [網頁版](https://pinyin.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/pinyin.apk) |
-| 基礎幾何（繁中＋英文） | [網頁版](https://basic-geometry.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/basic-geometry.apk) |
-| 基础几何（簡中＋英文） | [網頁版](https://basic-geometry-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/basic-geometry-cn.apk) |
-| 四則運算表（繁中＋英文） | [網頁版](https://arithmetic-tables.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables.apk) |
-| 四则运算表（簡中＋英文） | [網頁版](https://arithmetic-tables-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/arithmetic-tables-cn.apk) |
-| 自然科學小學堂（繁中＋英文） | [網頁版](https://science.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/science.apk) |
-| 迪諾文字大尋寶（繁中＋英文） | [網頁版](https://dino-word-hunt-tw.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-tw.apk) |
-| 迪諾文字大尋寶（繁中＋日文） | [網頁版](https://dino-word-hunt-twja.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-twja.apk) |
-| 迪诺文字大寻宝（簡中＋英文） | [網頁版](https://dino-word-hunt-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cn.apk) |
-| 迪诺文字大寻宝（簡中＋日文） | [網頁版](https://dino-word-hunt-cnja.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/latest/download/dino-word-hunt-cnja.apk) |
+| 數學遊樂園 | [網頁版](https://mathpark.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/mathpark-1.0.11-48c5891013c9.apk) |
+| 新課綱數學 | [網頁版](https://newmath.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/newmath-1.0.11-7aa337835976.apk) |
+| 迪諾玩注音（繁中＋英文） | [網頁版](https://zhuyin.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/zhuyin-1.0.9-b42debd11745.apk) |
+| 迪诺玩拼音（簡中＋英文） | [網頁版](https://pinyin.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/pinyin-1.0.9-19884b75465e.apk) |
+| 基礎幾何（繁中＋英文） | [網頁版](https://basic-geometry.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/basic-geometry-1.0.9-f5672489b5e6.apk) |
+| 基础几何（簡中＋英文） | [網頁版](https://basic-geometry-cn.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/basic-geometry-cn-1.0.9-bb5b1866ad99.apk) |
+| 四則運算表（繁中＋英文） | [網頁版](https://arithmetic-tables.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/arithmetic-tables-1.0.9-6cb53aa57456.apk) |
+| 四则运算表（簡中＋英文） | [網頁版](https://arithmetic-tables-cn.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/arithmetic-tables-cn-1.0.9-98a84f297618.apk) |
+| 自然科學小學堂（繁中＋英文） | [網頁版](https://science.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/science-1.0.9-6277f768992b.apk) |
+| 迪諾文字大尋寶（繁中＋英文） | [網頁版](https://dino-word-hunt-tw.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/dino-word-hunt-tw-1.0.1-0aea8af9ce9b.apk) |
+| 迪諾文字大尋寶（繁中＋日文） | [網頁版](https://dino-word-hunt-twja.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/dino-word-hunt-twja-1.0.1-3a76fb0a37a5.apk) |
+| 迪诺文字大寻宝（簡中＋英文） | [網頁版](https://dino-word-hunt-cn.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/dino-word-hunt-cn-1.0.1-77848848d1ff.apk) |
+| 迪诺文字大寻宝（簡中＋日文） | [網頁版](https://dino-word-hunt-cnja.dinoailearning.com/) | [下載 APK](https://course-downloads.dinoaiabc.com/android/dino-word-hunt-cnja-1.0.1-d2f19c4256c8.apk) |
 | See It and Say It S1～S6（繁體學生版，12 本） | [網頁版](https://s-series.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-series-1.0.0/s-series.apk) |
 | See It and Say It S1～S6（簡體老師版，六冊合併） | [網頁版](https://s-series-teacher-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-cn-homework-1.0.2/s-series-teacher-cn.apk) |
 | See It and Say It S1 学生版 | [網頁版](https://s1-cn.dinoailearning.com/) | [下載 APK](https://github.com/ichanchiu/dino-math-android-releases/releases/download/s-cn-homework-1.0.2/s1-cn.apk) |
